@@ -57,7 +57,6 @@
                 <a href="#concerns" class="hover:text-brand-gold transition duration-200">Focus Areas</a>
                 <a href="#gallery" class="hover:text-brand-gold transition duration-200">Department Gallery</a>
                 <a href="#interactive" class="hover:text-brand-gold transition duration-200">Interactive Math Lab</a>
-                <a href="#missions" class="hover:text-brand-gold transition duration-200">Missions & Pillars</a>
             </nav>
             <div class="md:hidden">
                 <button id="mobileMenuBtn" class="text-white hover:text-brand-gold focus:outline-none">
@@ -84,7 +83,7 @@
                     <div class="lg:col-span-7 space-y-6">
                         <div class="inline-flex items-center space-x-2 bg-brand-softGold text-brand-accent px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">
                             <i class="fa-solid fa-brain"></i>
-                            <span>LTPSS Mathematics Panel</span>
+                            <span>LTPSS Mathematics Department</span>
                         </div>
                         <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold font-serif text-brand-indigo leading-tight">
                             Inspiring the Next Generation of <span class="text-brand-accent">Analytical Thinkers</span>
@@ -244,28 +243,10 @@
                         Departmental Photo Gallery
                     </h2>
                     <p class="text-slate-600 mt-2">
-                        Browse active collaborative lessons, math games, Olympiad milestones, or use the uploader below to load your custom photos instantly!
+                        Browse active collaborative lessons, math games, Olympiad milestones!
                     </p>
                 </div>
 
-                <!-- Interactive Filter Tabs -->
-                <div class="flex flex-wrap justify-center gap-2 md:gap-4 mb-8 border-b border-slate-200 pb-6">
-                    <button class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 bg-brand-indigo text-white shadow-md focus:outline-none" data-category="all">
-                        <i class="fa-solid fa-images mr-1.5"></i> All Photos
-                    </button>
-                    <button class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 bg-slate-100 text-slate-700 hover:bg-slate-200 focus:outline-none" data-category="classroom">
-                        <i class="fa-solid fa-book-open-reader mr-1.5"></i> Classroom Learning
-                    </button>
-                    <button class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 bg-slate-100 text-slate-700 hover:bg-slate-200 focus:outline-none" data-category="competitions">
-                        <i class="fa-solid fa-trophy mr-1.5"></i> Competitions & Olympiad
-                    </button>
-                    <button class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 bg-slate-100 text-slate-700 hover:bg-slate-200 focus:outline-none" data-category="stem">
-                        <i class="fa-solid fa-gears mr-1.5"></i> STEM & Math Day
-                    </button>
-                    <button class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 focus:outline-none" data-category="uploaded">
-                        <i class="fa-solid fa-cloud-arrow-up mr-1.5"></i> My Uploaded Photos
-                    </button>
-                </div>
 
                 <!-- Drag & Drop live uploader container (only visible under "My Uploaded Photos" or as utility) -->
                 <div id="uploadWidgetContainer" class="hidden max-w-3xl mx-auto mb-10 transition-all duration-300">
@@ -313,7 +294,7 @@
 
                     <!-- Photo 2: Competitions -->
                     <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="competitions">
-                        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&q=80&w=800" 
+                        <img src="photo2.jpg" 
                              alt="Olympiad Award Winners" 
                              onerror="this.src='https://placehold.co/800x600/1e1b4b/0d9488?text=Mathematics+Olympiad+Victory'"
                              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
@@ -326,7 +307,7 @@
 
                     <!-- Photo 3: STEM & Math Day -->
                     <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="stem">
-                        <img src="https://images.unsplash.com/photo-1564951434112-64d74cc2a2d7?auto=format&fit=crop&q=80&w=800" 
+                        <img src="photo3.jpg" 
                              alt="3D Polyhedron Construction" 
                              onerror="this.src='https://placehold.co/800x600/0f172a/d97706?text=Geometric+Modeling+Day'"
                              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
@@ -339,7 +320,7 @@
 
                     <!-- Photo 4: Classroom Learning -->
                     <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="classroom">
-                        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&q=80&w=800" 
+                        <img src="photo4.jpg" 
                              alt="Interactive Smartboard Algebra" 
                              onerror="this.src='https://placehold.co/800x600/1e1b4b/f59e0b?text=Active+Smartboard+Inquiry'"
                              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
@@ -352,7 +333,7 @@
 
                     <!-- Photo 5: Competitions -->
                     <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="competitions">
-                        <img src="https://images.unsplash.com/photo-1518133680790-39857304f517?auto=format&fit=crop&q=80&w=800" 
+                        <img src="photo5.jpg" 
                              alt="Students Solving Puzzles" 
                              onerror="this.src='https://placehold.co/800x600/1e1b4b/0d9488?text=Speedcubing+Showdown'"
                              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
@@ -363,18 +344,101 @@
                         </div>
                     </div>
 
-                    <!-- Photo 6: STEM & Math Day -->
-                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="stem">
-                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800" 
-                             alt="Data Science Project" 
-                             onerror="this.src='https://placehold.co/800x600/0f172a/d97706?text=Big+Data+Analytic+Day'"
+                    <!-- Photo 6: Competitions -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="competitions">
+                        <img src="photo6.jpg" 
+                             alt="Students Solving Puzzles" 
+                             onerror="this.src='https://placehold.co/800x600/1e1b4b/0d9488?text=Speedcubing+Showdown'"
                              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">STEM & Math Day</span>
-                            <h4 class="text-white font-bold mt-1 text-md">Socio-Economic Statistical Modeling</h4>
-                            <p class="text-slate-300 text-xs mt-1">Applying linear algebra and probability models to local financial trends.</p>
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Competitions & Olympiad</span>
+                            <h4 class="text-white font-bold mt-1 text-md">Speedcubing and Combinatorics Championship</h4>
+                            <p class="text-slate-300 text-xs mt-1">Fast-paced algorithms challenge testing spatial thinking and permutations.</p>
                         </div>
                     </div>
+
+                    <!-- Photo 7: Competitions -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="competitions">
+                        <img src="photo7.jpg" 
+                             alt="Students Solving Puzzles" 
+                             onerror="this.src='https://placehold.co/800x600/1e1b4b/0d9488?text=Speedcubing+Showdown'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Competitions & Olympiad</span>
+                            <h4 class="text-white font-bold mt-1 text-md">Speedcubing and Combinatorics Championship</h4>
+                            <p class="text-slate-300 text-xs mt-1">Fast-paced algorithms challenge testing spatial thinking and permutations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Photo 8: Competitions -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="competitions">
+                        <img src="photo8.jpg" 
+                             alt="Students Solving Puzzles" 
+                             onerror="this.src='https://placehold.co/800x600/1e1b4b/0d9488?text=Speedcubing+Showdown'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Competitions & Olympiad</span>
+                            <h4 class="text-white font-bold mt-1 text-md">Speedcubing and Combinatorics Championship</h4>
+                            <p class="text-slate-300 text-xs mt-1">Fast-paced algorithms challenge testing spatial thinking and permutations.</p>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Photo 9: Competitions -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="competitions">
+                        <img src="photo9.jpg" 
+                             alt="Students Solving Puzzles" 
+                             onerror="this.src='https://placehold.co/800x600/1e1b4b/0d9488?text=Speedcubing+Showdown'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Competitions & Olympiad</span>
+                            <h4 class="text-white font-bold mt-1 text-md">Speedcubing and Combinatorics Championship</h4>
+                            <p class="text-slate-300 text-xs mt-1">Fast-paced algorithms challenge testing spatial thinking and permutations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Photo 10: Competitions -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="competitions">
+                        <img src="photo10.jpg" 
+                             alt="Students Solving Puzzles" 
+                             onerror="this.src='https://placehold.co/800x600/1e1b4b/0d9488?text=Speedcubing+Showdown'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Competitions & Olympiad</span>
+                            <h4 class="text-white font-bold mt-1 text-md">Speedcubing and Combinatorics Championship</h4>
+                            <p class="text-slate-300 text-xs mt-1">Fast-paced algorithms challenge testing spatial thinking and permutations.</p>
+                        </div>
+                    </div>
+
+
+
+                     <!-- Photo 11: Competitions -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="competitions">
+                        <img src="photo11.jpg" 
+                             alt="Students Solving Puzzles" 
+                             onerror="this.src='https://placehold.co/800x600/1e1b4b/0d9488?text=Speedcubing+Showdown'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Competitions & Olympiad</span>
+                            <h4 class="text-white font-bold mt-1 text-md">Speedcubing and Combinatorics Championship</h4>
+                            <p class="text-slate-300 text-xs mt-1">Fast-paced algorithms challenge testing spatial thinking and permutations.</p>
+                        </div>
+                    </div>
+
+                     <!-- Photo 12: Competitions -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="competitions">
+                        <img src="photo12.jpg" 
+                             alt="Students Solving Puzzles" 
+                             onerror="this.src='https://placehold.co/800x600/1e1b4b/0d9488?text=Speedcubing+Showdown'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Competitions & Olympiad</span>
+                            <h4 class="text-white font-bold mt-1 text-md">Speedcubing and Combinatorics Championship</h4>
+                            <p class="text-slate-300 text-xs mt-1">Fast-paced algorithms challenge testing spatial thinking and permutations.</p>
+                        </div>
+                    </div>
+
 
                 </div>
             </div>
@@ -466,118 +530,6 @@
         </section>
 
         <section id="missions" class="py-16 bg-slate-50 border-t border-slate-200">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center mb-12">
-                    <span class="text-brand-accent text-sm font-extrabold uppercase tracking-widest">Our Blueprint</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold font-serif text-brand-indigo mt-2">
-                        Departmental Mission & Strategic Pillars
-                    </h2>
-                    <p class="text-slate-600 mt-2">
-                        We base our strategic plans around these six core directives to empower students holistically.
-                    </p>
-                </div>
-
-                <!-- Sleek Accordion Layout -->
-                <div class="space-y-4">
-                    
-                    <!-- Accordion Item 1 -->
-                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
-                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m1">
-                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
-                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">A</span>
-                                Critical & Creative Inquiry
-                            </span>
-                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
-                        </button>
-                        <div id="m1" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
-                            <p class="text-sm text-slate-700 leading-relaxed">
-                                Develop students’ ability to think critically and creatively, to conceptualize, inquire and reason mathematically, and to use mathematics to formulate and solve problems in daily life as well as in mathematical contexts and other disciplines.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Accordion Item 2 -->
-                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
-                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m2">
-                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
-                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">B</span>
-                                Fluent Mathematical Language
-                            </span>
-                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
-                        </button>
-                        <div id="m2" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
-                            <p class="text-sm text-slate-700 leading-relaxed">
-                                Develop students’ ability to communicate with others and express their views clearly and logically in mathematical language, proving points with rigorous, clean-cut proofs.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Accordion Item 3 -->
-                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
-                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m3">
-                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
-                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">C</span>
-                                Numerical Manipulation Confidence
-                            </span>
-                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
-                        </button>
-                        <div id="m3" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
-                            <p class="text-sm text-slate-700 leading-relaxed">
-                                Develop students’ ability to manipulate numbers, symbols and other mathematical objects confidently, avoiding simple computational friction.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Accordion Item 4 -->
-                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
-                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m4">
-                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
-                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">D</span>
-                                Appreciation of Spatial Structures
-                            </span>
-                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
-                        </button>
-                        <div id="m4" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
-                            <p class="text-sm text-slate-700 leading-relaxed">
-                                Develop students’ number sense, symbol sense, spatial sense, measurement sense and the capacity to appreciate structure and patterns within equations and physical geometries.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Accordion Item 5 -->
-                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
-                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m5">
-                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
-                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">E</span>
-                                Aesthetic & Cultural Appreciation
-                            </span>
-                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
-                        </button>
-                        <div id="m5" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
-                            <p class="text-sm text-slate-700 leading-relaxed">
-                                Develop students’ positive attitude towards mathematics learning and appreciation of the aesthetic nature and cultural aspects of mathematics through history.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Accordion Item 6 -->
-                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
-                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m6">
-                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
-                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">F</span>
-                                Pathway to Academic Excellence
-                            </span>
-                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
-                        </button>
-                        <div id="m6" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
-                            <p class="text-sm text-slate-700 leading-relaxed">
-                                Help students to achieve academic excellence through structured test preparations, mathematics tournaments, olympiad mentorships, and active individual guidance.
-                            </p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
         </section>
 
     </main>
@@ -603,7 +555,6 @@
                         <li><a href="#concerns" class="hover:text-white transition">Three Major Concerns</a></li>
                         <li><a href="#gallery" class="hover:text-white transition">Department Gallery</a></li>
                         <li><a href="#interactive" class="hover:text-white transition">Interactive Math Lab</a></li>
-                        <li><a href="#missions" class="hover:text-white transition">Vision & Pillars</a></li>
                     </ul>
                 </div>
                 <div>
@@ -612,7 +563,6 @@
                         8 Main Street, Tai Po<br>
                         New Territories, Hong Kong<br>
                         Tel: (852) 2685 1210<br>
-                        Email: math@ltpss.edu.hk
                     </p>
                 </div>
             </div>
