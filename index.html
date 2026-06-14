@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematics Department | Law Ting Pong Secondary School</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for sleek mathematical icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0F172A', // Slate 900
+                            indigo: '#1E1B4B', // Indigo 950
+                            accent: '#D97706', // Amber 600
+                            gold: '#F59E0B', // Amber 500
+                            softGold: '#FEF3C7', // Amber 100
+                            teal: '#0D9488', // Teal 600
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .math-bg {
+            background-image: radial-gradient(rgba(217, 119, 6, 0.1) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans selection:bg-brand-accent selection:text-white">
+
+    <header class="sticky top-0 z-50 bg-brand-indigo text-white shadow-lg border-b border-brand-accent/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="bg-gradient-to-tr from-brand-accent to-yellow-400 p-2.5 rounded-lg text-white shadow-md">
+                    <i class="fa-solid fa-compass-drafting text-xl animate-pulse"></i>
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-brand-gold font-semibold">Law Ting Pong Secondary School</span>
+                    <h1 class="text-lg font-bold font-serif tracking-tight leading-none">Mathematics Department</h1>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#welcome" class="hover:text-brand-gold transition duration-200">About Us</a>
+                <a href="#concerns" class="hover:text-brand-gold transition duration-200">Focus Areas</a>
+                <a href="#gallery" class="hover:text-brand-gold transition duration-200">Department Gallery</a>
+                <a href="#interactive" class="hover:text-brand-gold transition duration-200">Interactive Math Lab</a>
+                <a href="#missions" class="hover:text-brand-gold transition duration-200">Missions & Pillars</a>
+            </nav>
+            <div class="md:hidden">
+                <button id="mobileMenuBtn" class="text-white hover:text-brand-gold focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Dropdown Navigation Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-brand-indigo/95 backdrop-blur-md border-b border-brand-accent/20 px-4 py-4 space-y-3">
+            <a href="#welcome" class="block text-white hover:text-brand-gold">About Us</a>
+            <a href="#concerns" class="block text-white hover:text-brand-gold">Focus Areas</a>
+            <a href="#gallery" class="block text-white hover:text-brand-gold">Department Gallery</a>
+            <a href="#interactive" class="block text-white hover:text-brand-gold">Interactive Math Lab</a>
+            <a href="#missions" class="block text-white hover:text-brand-gold">Missions & Pillars</a>
+        </div>
+    </header>
+
+    <main class="math-bg">
+        <section id="welcome" class="relative py-16 lg:py-24 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left Column: Department Description -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center space-x-2 bg-brand-softGold text-brand-accent px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">
+                            <i class="fa-solid fa-brain"></i>
+                            <span>LTPSS Mathematics Panel</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold font-serif text-brand-indigo leading-tight">
+                            Inspiring the Next Generation of <span class="text-brand-accent">Analytical Thinkers</span>
+                        </h2>
+                        
+                        <!-- Main Paragraph (approx. 80 words) -->
+                        <p class="text-lg text-slate-700 leading-relaxed font-normal">
+                            Our Mathematics Department is dedicated to fostering an engaging learning environment where students achieve academic excellence while developing vital lifelong skills. We cultivate deep numerical, spatial, and symbolic intuition, empowering students to think critically and solve complex real-world problems. By transforming abstract formulas into logical tools for inquiry, we inspire a positive attitude toward mathematics. Our students do not just memorize rules; they learn to appreciate the elegant patterns, cultural history, and aesthetic beauty of mathematical structures across multiple disciplines.
+                        </p>
+
+                        <div class="flex flex-wrap gap-4 pt-4">
+                            <a href="#interactive" class="bg-brand-indigo text-white hover:bg-brand-accent transition duration-300 px-6 py-3 rounded-lg font-semibold shadow-md inline-flex items-center space-x-2">
+                                <i class="fa-solid fa-compass"></i>
+                                <span>Try Interactive Sandbox</span>
+                            </a>
+                            <a href="#gallery" class="border-2 border-brand-indigo text-brand-indigo hover:bg-brand-indigo hover:text-white transition duration-300 px-6 py-3 rounded-lg font-semibold inline-flex items-center space-x-2">
+                                <span>View Activities Photo Gallery</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Interactive Decorative Hero Graphic -->
+                    <div class="lg:col-span-5 relative">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-brand-accent/20 to-indigo-500/20 rounded-2xl blur-2xl transform rotate-3"></div>
+                        <div class="relative bg-white border border-slate-200 shadow-2xl p-6 sm:p-8 rounded-2xl">
+                            <!-- SVG Graphic Representing Collaboration and Mathematical Patterns -->
+                            <div class="w-full h-64 flex items-center justify-center bg-slate-900 rounded-xl relative overflow-hidden">
+                                <svg class="absolute inset-0 w-full h-full opacity-30" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.5"/>
+                                        </pattern>
+                                    </defs>
+                                    <rect width="100%" height="100%" fill="url(#grid)" />
+                                </svg>
+                                
+                                <svg class="relative w-48 h-48 animate-[spin_60s_linear_infinite]" viewBox="0 0 200 200">
+                                    <!-- Concentric geometric nodes -->
+                                    <circle cx="100" cy="100" r="90" fill="none" stroke="#D97706" stroke-dasharray="5,5" stroke-width="1.5" />
+                                    <circle cx="100" cy="100" r="70" fill="none" stroke="#ffffff" stroke-dasharray="10,5" stroke-width="1" />
+                                    <!-- Rotating geometric axes -->
+                                    <line x1="10" y1="100" x2="190" y2="100" stroke="#0D9488" stroke-width="1.5" opacity="0.8"/>
+                                    <line x1="100" y1="10" x2="100" y2="190" stroke="#0D9488" stroke-width="1.5" opacity="0.8"/>
+                                    <polygon points="100,25 165,138 35,138" fill="none" stroke="#F59E0B" stroke-width="2" />
+                                    <polygon points="100,175 35,62 165,62" fill="none" stroke="#38BDF8" stroke-width="1" opacity="0.6"/>
+                                </svg>
+                                <div class="absolute bottom-4 left-4 right-4 bg-slate-900/90 backdrop-blur border border-slate-700 p-3 rounded-lg">
+                                    <p class="text-xs text-brand-gold font-mono text-center">
+                                        <i class="fa-solid fa-square-root-variable mr-1"></i> f(x) = sin(x) + cos(x) • Integration
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="mt-4 text-center">
+                                <span class="text-sm font-semibold text-slate-800">Collaborative & Visual Mathematics</span>
+                                <p class="text-xs text-slate-500 mt-1">Cultivating deep intuitive reasoning through active visual discovery.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="concerns" class="py-16 bg-slate-100 border-y border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-brand-accent text-sm font-extrabold uppercase tracking-widest">Our Directives</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-serif text-brand-indigo mt-2">
+                        Three Major Concerns & Initiatives
+                    </h2>
+                    <p class="text-slate-600 mt-3 text-lg">
+                        Ensuring mathematical competency through logical pathways, interactive discussion, and performance mastery.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Concern 1 Card -->
+                    <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 overflow-hidden border border-slate-200 flex flex-col h-full">
+                        <div class="p-6 bg-brand-indigo text-white relative overflow-hidden h-48 flex flex-col justify-between">
+                            <div class="absolute -right-10 -top-10 bg-brand-accent/20 w-32 h-32 rounded-full flex items-center justify-center">
+                                <i class="fa-solid fa-cubes text-slate-800 text-4xl opacity-20"></i>
+                            </div>
+                            <span class="bg-brand-accent text-white text-xs px-3 py-1 rounded-full font-bold w-fit uppercase">Initiative 01</span>
+                            <div>
+                                <h3 class="text-xl font-bold mt-2 font-serif">Logic & Critical Inquiry</h3>
+                                <p class="text-xs text-brand-softGold/80 font-mono mt-1">Mental & Analytical Mastery</p>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                We train students to conceptualize, reason, and formulate solutions creatively rather than relying on rote memorization. By applying mathematical frameworks to daily life, our learners develop strong problem-solving capacities, spatial sense, and an ability to analyze patterns critically across multiple scientific disciplines.
+                            </p>
+                            <div class="border-t border-slate-100 pt-4 flex items-center justify-between text-xs text-slate-500">
+                                <span class="font-medium text-brand-accent"><i class="fa-solid fa-microscope mr-1"></i> Inquiry-based learning</span>
+                                <span>LTPSS Core</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Concern 2 Card -->
+                    <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 overflow-hidden border border-slate-200 flex flex-col h-full">
+                        <div class="p-6 bg-brand-indigo text-white relative overflow-hidden h-48 flex flex-col justify-between">
+                            <div class="absolute -right-10 -top-10 bg-brand-teal/30 w-32 h-32 rounded-full flex items-center justify-center">
+                                <i class="fa-solid fa-comments text-slate-800 text-4xl opacity-20"></i>
+                            </div>
+                            <span class="bg-brand-teal text-white text-xs px-3 py-1 rounded-full font-bold w-fit uppercase">Initiative 02</span>
+                            <div>
+                                <h3 class="text-xl font-bold mt-2 font-serif">Articulate Communication</h3>
+                                <p class="text-xs text-brand-softGold/80 font-mono mt-1">Defensive Logic & Proofs</p>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                True mastery requires sharing ideas. We emphasize standard mathematical language to help students express complex logical relationships clearly. Through structured presentations and mathematical dialogue, our students learn to articulate their theories, defend logical proofs, and collaborate meaningfully with others.
+                            </p>
+                            <div class="border-t border-slate-100 pt-4 flex items-center justify-between text-xs text-slate-500">
+                                <span class="font-medium text-brand-teal"><i class="fa-solid fa-quote-left mr-1"></i> Logical Expression</span>
+                                <span>LTPSS Core</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Concern 3 Card -->
+                    <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 overflow-hidden border border-slate-200 flex flex-col h-full">
+                        <div class="p-6 bg-brand-indigo text-white relative overflow-hidden h-48 flex flex-col justify-between">
+                            <div class="absolute -right-10 -top-10 bg-yellow-600/20 w-32 h-32 rounded-full flex items-center justify-center">
+                                <i class="fa-solid fa-graduation-cap text-slate-800 text-4xl opacity-20"></i>
+                            </div>
+                            <span class="bg-brand-gold text-white text-xs px-3 py-1 rounded-full font-bold w-fit uppercase">Initiative 03</span>
+                            <div>
+                                <h3 class="text-xl font-bold mt-2 font-serif">Academic Excellence</h3>
+                                <p class="text-xs text-brand-softGold/80 font-mono mt-1">Computational & STEM Successs</p>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                We support every student in reaching their highest potential through rigorous training in core numeric and symbolic manipulation. Our balanced curriculum builds computational fluency and deep structural appreciation, preparing students to excel in examinations, tackle STEM subjects, and secure future academic breakthroughs.
+                            </p>
+                            <div class="border-t border-slate-100 pt-4 flex items-center justify-between text-xs text-slate-500">
+                                <span class="font-medium text-brand-gold"><i class="fa-solid fa-award mr-1"></i> Competitive Standings</span>
+                                <span>LTPSS Core</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-10">
+                    <span class="text-brand-accent text-sm font-extrabold uppercase tracking-widest">LTPSS Math In Action</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-serif text-brand-indigo mt-2">
+                        Departmental Photo Gallery
+                    </h2>
+                    <p class="text-slate-600 mt-2">
+                        Browse active collaborative lessons, math games, Olympiad milestones, or use the uploader below to load your custom photos instantly!
+                    </p>
+                </div>
+
+                <!-- Interactive Filter Tabs -->
+                <div class="flex flex-wrap justify-center gap-2 md:gap-4 mb-8 border-b border-slate-200 pb-6">
+                    <button class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 bg-brand-indigo text-white shadow-md focus:outline-none" data-category="all">
+                        <i class="fa-solid fa-images mr-1.5"></i> All Photos
+                    </button>
+                    <button class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 bg-slate-100 text-slate-700 hover:bg-slate-200 focus:outline-none" data-category="classroom">
+                        <i class="fa-solid fa-book-open-reader mr-1.5"></i> Classroom Learning
+                    </button>
+                    <button class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 bg-slate-100 text-slate-700 hover:bg-slate-200 focus:outline-none" data-category="competitions">
+                        <i class="fa-solid fa-trophy mr-1.5"></i> Competitions & Olympiad
+                    </button>
+                    <button class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 bg-slate-100 text-slate-700 hover:bg-slate-200 focus:outline-none" data-category="stem">
+                        <i class="fa-solid fa-gears mr-1.5"></i> STEM & Math Day
+                    </button>
+                    <button class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 focus:outline-none" data-category="uploaded">
+                        <i class="fa-solid fa-cloud-arrow-up mr-1.5"></i> My Uploaded Photos
+                    </button>
+                </div>
+
+                <!-- Drag & Drop live uploader container (only visible under "My Uploaded Photos" or as utility) -->
+                <div id="uploadWidgetContainer" class="hidden max-w-3xl mx-auto mb-10 transition-all duration-300">
+                    <div class="border-2 border-dashed border-amber-400 bg-amber-50/40 rounded-2xl p-8 text-center cursor-pointer hover:bg-amber-50 transition" id="dropzone">
+                        <input type="file" id="fileInput" class="hidden" accept="image/*" multiple>
+                        <i class="fa-solid fa-cloud-arrow-up text-4xl text-amber-600 mb-3 animate-bounce"></i>
+                        <h4 class="text-md font-bold text-slate-800">Drag & Drop Your School Photos Here</h4>
+                        <p class="text-sm text-slate-600 mt-1">or <span class="text-amber-600 underline font-semibold">click to browse</span> files from your computer</p>
+                        <p class="text-xs text-slate-400 mt-2">Images will instantly be added to your webpage preview in the "My Uploaded Photos" tab!</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="galleryGrid">
+                    
+                    <!-- Pre-loaded Standard Local Files (Triggers if visitor saved locally as photo1.jpg etc) -->
+                    <div class="gallery-item hidden group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="uploaded">
+                        <img src="photo1.jpg" alt="Uploaded School Photo 1" onerror="this.parentNode.classList.add('hidden-fallback')" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">My Uploaded Photos</span>
+                            <h4 class="text-white font-bold mt-1 text-md">LTPSS School Activity Photo 1</h4>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item hidden group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="uploaded">
+                        <img src="photo2.jpg" alt="Uploaded School Photo 2" onerror="this.parentNode.classList.add('hidden-fallback')" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">My Uploaded Photos</span>
+                            <h4 class="text-white font-bold mt-1 text-md">LTPSS School Activity Photo 2</h4>
+                        </div>
+                    </div>
+
+                    <!-- Photo 1: Classroom Learning -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="classroom">
+                        <img src="photo1.jpg" 
+                             alt="Collaborative Mathematics Group Work" 
+                             onerror="this.src='https://placehold.co/800x600/1e1b4b/f59e0b?text=Collaborative+Inquiry'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Classroom Learning</span>
+                            <h4 class="text-white font-bold mt-1 text-md">Collaborative Formula Analysis</h4>
+                            <p class="text-slate-300 text-xs mt-1">Students working in peer groups to derive geometric and spatial formulas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Photo 2: Competitions -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="competitions">
+                        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&q=80&w=800" 
+                             alt="Olympiad Award Winners" 
+                             onerror="this.src='https://placehold.co/800x600/1e1b4b/0d9488?text=Mathematics+Olympiad+Victory'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Competitions & Olympiad</span>
+                            <h4 class="text-white font-bold mt-1 text-md">LTPSS Olympiad Team Victory</h4>
+                            <p class="text-slate-300 text-xs mt-1">Our mathematics team celebrating outstanding performance in Hong Kong level cups.</p>
+                        </div>
+                    </div>
+
+                    <!-- Photo 3: STEM & Math Day -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="stem">
+                        <img src="https://images.unsplash.com/photo-1564951434112-64d74cc2a2d7?auto=format&fit=crop&q=80&w=800" 
+                             alt="3D Polyhedron Construction" 
+                             onerror="this.src='https://placehold.co/800x600/0f172a/d97706?text=Geometric+Modeling+Day'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">STEM & Math Day</span>
+                            <h4 class="text-white font-bold mt-1 text-md">3D Polyhedron Modeling Sandbox</h4>
+                            <p class="text-slate-300 text-xs mt-1">Hands-on topological construction utilizing geometric nodes and vertices.</p>
+                        </div>
+                    </div>
+
+                    <!-- Photo 4: Classroom Learning -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="classroom">
+                        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&q=80&w=800" 
+                             alt="Interactive Smartboard Algebra" 
+                             onerror="this.src='https://placehold.co/800x600/1e1b4b/f59e0b?text=Active+Smartboard+Inquiry'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Classroom Learning</span>
+                            <h4 class="text-white font-bold mt-1 text-md">Active Calculus Inquiry</h4>
+                            <p class="text-slate-300 text-xs mt-1">Students presenting symbolic proofs of complex algebraic derivatives.</p>
+                        </div>
+                    </div>
+
+                    <!-- Photo 5: Competitions -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="competitions">
+                        <img src="https://images.unsplash.com/photo-1518133680790-39857304f517?auto=format&fit=crop&q=80&w=800" 
+                             alt="Students Solving Puzzles" 
+                             onerror="this.src='https://placehold.co/800x600/1e1b4b/0d9488?text=Speedcubing+Showdown'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">Competitions & Olympiad</span>
+                            <h4 class="text-white font-bold mt-1 text-md">Speedcubing and Combinatorics Championship</h4>
+                            <p class="text-slate-300 text-xs mt-1">Fast-paced algorithms challenge testing spatial thinking and permutations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Photo 6: STEM & Math Day -->
+                    <div class="gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl" data-category="stem">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800" 
+                             alt="Data Science Project" 
+                             onerror="this.src='https://placehold.co/800x600/0f172a/d97706?text=Big+Data+Analytic+Day'"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">STEM & Math Day</span>
+                            <h4 class="text-white font-bold mt-1 text-md">Socio-Economic Statistical Modeling</h4>
+                            <p class="text-slate-300 text-xs mt-1">Applying linear algebra and probability models to local financial trends.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="interactive" class="py-16 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left Column: Sandbox Explainer -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="text-brand-accent text-sm font-extrabold uppercase tracking-widest">Interactive Learning lab</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold font-serif text-brand-indigo leading-tight">
+                            Explore the Beauty of <span class="text-brand-teal">Spirograph Mathematics</span>
+                        </h2>
+                        <p class="text-slate-600 leading-relaxed">
+                            This live mathematical visualization demonstrates how shifting simple geometric constants instantly changes resulting patterns. We use tools like these to develop students' intuitive <strong>number sense, spatial sense, and aesthetic appreciation</strong> of mathematics.
+                        </p>
+                        <div class="bg-brand-softGold/40 border border-brand-accent/20 p-4 rounded-xl space-y-2">
+                            <h4 class="font-semibold text-brand-indigo flex items-center">
+                                <i class="fa-solid fa-circle-info mr-2 text-brand-accent"></i> How to use this sandbox:
+                            </h4>
+                            <ul class="text-sm text-slate-700 list-disc pl-5 space-y-1">
+                                <li>Manipulate the mathematical constants below using the sliders.</li>
+                                <li>Watch the coordinates trace complex, beautiful loops live.</li>
+                                <li>Click <strong>Animate Drawing</strong> or toggle the <strong>Reset</strong> values.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Mathematical Sliders Control Panel -->
+                        <div class="space-y-4 pt-2">
+                            <div>
+                                <div class="flex justify-between text-sm font-medium text-slate-700 mb-1">
+                                    <label for="sliderR">Fixed Outer Circle Radius (R)</label>
+                                    <span id="valR" class="text-brand-accent font-mono">100</span>
+                                </div>
+                                <input type="range" id="sliderR" min="40" max="180" value="100" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-brand-accent">
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm font-medium text-slate-700 mb-1">
+                                    <label for="slider_r">Rotating Inner Circle Radius (r)</label>
+                                    <span id="val_r" class="text-brand-accent font-mono">60</span>
+                                </div>
+                                <input type="range" id="slider_r" min="10" max="120" value="60" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-brand-accent">
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm font-medium text-slate-700 mb-1">
+                                    <label for="sliderD">Pen Offset Distance (d)</label>
+                                    <span id="valD" class="text-brand-accent font-mono">45</span>
+                                </div>
+                                <input type="range" id="sliderD" min="10" max="150" value="45" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-brand-accent">
+                            </div>
+
+                            <div class="flex space-x-2 pt-2">
+                                <button id="btnAnimate" class="flex-1 bg-brand-indigo hover:bg-brand-teal text-white py-2.5 px-4 rounded-lg font-semibold shadow transition duration-200 flex items-center justify-center space-x-2">
+                                    <i class="fa-solid fa-play"></i>
+                                    <span>Animate Drawing</span>
+                                </button>
+                                <button id="btnReset" class="bg-slate-200 hover:bg-slate-300 text-slate-700 py-2.5 px-4 rounded-lg font-semibold transition duration-200">
+                                    Reset
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Canvas Representation -->
+                    <div class="lg:col-span-7 flex flex-col items-center">
+                        <div class="w-full max-w-lg bg-slate-950 p-4 rounded-3xl shadow-xl border-4 border-slate-900 relative">
+                            <!-- Simulation Status Indicator -->
+                            <div class="absolute top-6 left-6 bg-slate-900/80 backdrop-blur px-3 py-1.5 rounded-full border border-slate-700 flex items-center space-x-2 z-10">
+                                <div id="statusDot" class="w-2.5 h-2.5 bg-brand-accent rounded-full animate-ping"></div>
+                                <span id="statusText" class="text-xs text-slate-300 font-mono">Ready to calculate</span>
+                            </div>
+                            
+                            <!-- Dynamic Canvas -->
+                            <div class="relative w-full aspect-square bg-slate-950 rounded-2xl overflow-hidden flex items-center justify-center">
+                                <canvas id="spiroCanvas" class="absolute inset-0 w-full h-full block bg-slate-950"></canvas>
+                            </div>
+                        </div>
+                        <div class="mt-4 text-center">
+                            <span class="text-xs font-mono text-slate-500">
+                                Parametric Equations: x(t)=(R-r)cos(t)+d•cos((R-r)t/r) | y(t)=(R-r)sin(t)-d•sin((R-r)t/r)
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="missions" class="py-16 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <span class="text-brand-accent text-sm font-extrabold uppercase tracking-widest">Our Blueprint</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-serif text-brand-indigo mt-2">
+                        Departmental Mission & Strategic Pillars
+                    </h2>
+                    <p class="text-slate-600 mt-2">
+                        We base our strategic plans around these six core directives to empower students holistically.
+                    </p>
+                </div>
+
+                <!-- Sleek Accordion Layout -->
+                <div class="space-y-4">
+                    
+                    <!-- Accordion Item 1 -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
+                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m1">
+                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
+                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">A</span>
+                                Critical & Creative Inquiry
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
+                        </button>
+                        <div id="m1" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                Develop students’ ability to think critically and creatively, to conceptualize, inquire and reason mathematically, and to use mathematics to formulate and solve problems in daily life as well as in mathematical contexts and other disciplines.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Item 2 -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
+                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m2">
+                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
+                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">B</span>
+                                Fluent Mathematical Language
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
+                        </button>
+                        <div id="m2" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                Develop students’ ability to communicate with others and express their views clearly and logically in mathematical language, proving points with rigorous, clean-cut proofs.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Item 3 -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
+                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m3">
+                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
+                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">C</span>
+                                Numerical Manipulation Confidence
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
+                        </button>
+                        <div id="m3" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                Develop students’ ability to manipulate numbers, symbols and other mathematical objects confidently, avoiding simple computational friction.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Item 4 -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
+                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m4">
+                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
+                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">D</span>
+                                Appreciation of Spatial Structures
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
+                        </button>
+                        <div id="m4" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                Develop students’ number sense, symbol sense, spatial sense, measurement sense and the capacity to appreciate structure and patterns within equations and physical geometries.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Item 5 -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
+                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m5">
+                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
+                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">E</span>
+                                Aesthetic & Cultural Appreciation
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
+                        </button>
+                        <div id="m5" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                Develop students’ positive attitude towards mathematics learning and appreciation of the aesthetic nature and cultural aspects of mathematics through history.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Item 6 -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all duration-300 shadow-sm">
+                        <button class="accordion-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" data-target="m6">
+                            <span class="text-md sm:text-lg font-semibold text-brand-indigo flex items-center">
+                                <span class="bg-brand-softGold text-brand-accent w-8 h-8 rounded-lg flex items-center justify-center font-bold mr-3 text-sm">F</span>
+                                Pathway to Academic Excellence
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
+                        </button>
+                        <div id="m6" class="accordion-content hidden border-t border-slate-100 bg-slate-50/50 px-6 py-5">
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                Help students to achieve academic excellence through structured test preparations, mathematics tournaments, olympiad mentorships, and active individual guidance.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-brand-navy text-slate-400 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2 space-y-4">
+                    <div class="flex items-center space-x-3 text-white">
+                        <div class="bg-brand-accent p-2 rounded-lg">
+                            <i class="fa-solid fa-infinity"></i>
+                        </div>
+                        <span class="text-xl font-bold font-serif">LTPSS</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+                        Building bright pathways and logical capabilities through immersive teaching and learning techniques at Law Ting Pong Secondary School.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#welcome" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#concerns" class="hover:text-white transition">Three Major Concerns</a></li>
+                        <li><a href="#gallery" class="hover:text-white transition">Department Gallery</a></li>
+                        <li><a href="#interactive" class="hover:text-white transition">Interactive Math Lab</a></li>
+                        <li><a href="#missions" class="hover:text-white transition">Vision & Pillars</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Contact Info</h4>
+                    <p class="text-sm text-slate-400">
+                        8 Main Street, Tai Po<br>
+                        New Territories, Hong Kong<br>
+                        Tel: (852) 2685 1210<br>
+                        Email: math@ltpss.edu.hk
+                    </p>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+                <p>&copy; 2026 Law Ting Pong Secondary School Mathematics Department. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Setup simple DOM Toggle variables for mobile menu
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Gallery Filter Tab Logic
+        const galleryTabs = document.querySelectorAll('.gallery-tab');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const uploadWidgetContainer = document.getElementById('uploadWidgetContainer');
+
+        galleryTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active classes from all tabs
+                galleryTabs.forEach(t => {
+                    t.classList.remove('bg-brand-indigo', 'text-white', 'shadow-md', 'bg-amber-500');
+                    t.classList.add('bg-slate-100', 'text-slate-700', 'hover:bg-slate-200');
+                });
+
+                // Add active classes to current tab
+                tab.classList.remove('bg-slate-100', 'text-slate-700', 'hover:bg-slate-200');
+                if (tab.getAttribute('data-category') === 'uploaded') {
+                    tab.classList.add('bg-amber-500', 'text-white', 'shadow-md');
+                    uploadWidgetContainer.classList.remove('hidden');
+                } else {
+                    tab.classList.add('bg-brand-indigo', 'text-white', 'shadow-md');
+                    uploadWidgetContainer.classList.add('hidden');
+                }
+
+                const selectedCategory = tab.getAttribute('data-category');
+
+                galleryItems.forEach(item => {
+                    const itemCategory = item.getAttribute('data-category');
+                    if (selectedCategory === 'all' || itemCategory === selectedCategory) {
+                        item.classList.remove('hidden');
+                        if (item.classList.contains('hidden-fallback')) {
+                            item.classList.add('hidden');
+                        } else {
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'scale(1)';
+                            }, 50);
+                        }
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.95)';
+                        setTimeout(() => {
+                            item.classList.add('hidden');
+                        }, 200);
+                    }
+                });
+            });
+        });
+
+        // --- Live Upload Preview Logic ---
+        const dropzone = document.getElementById('dropzone');
+        const fileInput = document.getElementById('fileInput');
+        const galleryGrid = document.getElementById('galleryGrid');
+
+        // Click to browse files
+        dropzone.addEventListener('click', () => fileInput.click());
+
+        // Handle file selection
+        fileInput.addEventListener('change', handleFiles);
+
+        // Drag and Drop listeners
+        dropzone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropzone.classList.add('border-brand-accent', 'bg-amber-100/60');
+        });
+
+        dropzone.addEventListener('dragleave', () => {
+            dropzone.classList.remove('border-brand-accent', 'bg-amber-100/60');
+        });
+
+        dropzone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropzone.classList.remove('border-brand-accent', 'bg-amber-100/60');
+            const files = e.dataTransfer.files;
+            if (files.length) {
+                fileInput.files = files;
+                handleFiles();
+            }
+        });
+
+        function handleFiles() {
+            const files = fileInput.files;
+            Array.from(files).forEach((file, index) => {
+                if (file.type.startsWith('image/')) {
+                    const reader = new FileReader();
+                    reader.onload = function(e) {
+                        createGalleryItem(e.target.result, file.name);
+                    }
+                    reader.readAsDataURL(file);
+                }
+            });
+        }
+
+        // Dynamically insert uploaded image into visual DOM list
+        function createGalleryItem(imgSrc, fileName) {
+            const newItem = document.createElement('div');
+            newItem.className = "gallery-item group relative overflow-hidden bg-slate-900 rounded-2xl shadow-md border border-slate-200 aspect-[4/3] transition-all duration-300 hover:shadow-xl opacity-0 transform scale-95";
+            newItem.setAttribute('data-category', 'uploaded');
+
+            newItem.innerHTML = `
+                <img src="${imgSrc}" alt="${fileName}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col justify-end p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <span class="text-xs font-semibold text-brand-gold uppercase tracking-wider">User Uploaded</span>
+                    <h4 class="text-white font-bold mt-1 text-md">${fileName.split('.')[0]}</h4>
+                    <p class="text-slate-300 text-xs mt-1">Uploaded custom school resource item.</p>
+                </div>
+            `;
+
+            // Prepend new image to grid
+            galleryGrid.insertBefore(newItem, galleryGrid.firstChild);
+
+            // Trigger animation fade-in
+            setTimeout(() => {
+                newItem.classList.remove('opacity-0', 'scale-95');
+                newItem.style.opacity = '1';
+                newItem.style.transform = 'scale(1)';
+            }, 100);
+        }
+
+        // Accordion functionality for Mission & Pillar items
+        const accordionToggles = document.querySelectorAll('.accordion-toggle');
+        accordionToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const targetId = toggle.getAttribute('data-target');
+                const targetContent = document.getElementById(targetId);
+                const icon = toggle.querySelector('i');
+
+                // Check if currently open
+                const isOpen = !targetContent.classList.contains('hidden');
+
+                // Close all others
+                document.querySelectorAll('.accordion-content').forEach(content => {
+                    content.classList.add('hidden');
+                });
+                document.querySelectorAll('.accordion-toggle i').forEach(itemIcon => {
+                    itemIcon.classList.remove('rotate-180');
+                });
+
+                // Toggle targeted one
+                if (!isOpen) {
+                    targetContent.classList.remove('hidden');
+                    icon.classList.add('rotate-180');
+                    toggle.parentElement.classList.add('ring-2', 'ring-brand-accent/30');
+                } else {
+                    toggle.parentElement.classList.remove('ring-2', 'ring-brand-accent/30');
+                }
+            });
+        });
+
+        // Initial default state: Open first accordion item
+        if(accordionToggles.length > 0) {
+            accordionToggles[0].click();
+        }
+
+        // --- Spirograph Interactive Canvas Logic ---
+        const canvas = document.getElementById('spiroCanvas');
+        const ctx = canvas.getContext('2d');
+
+        // Sliders
+        const sliderR = document.getElementById('sliderR');
+        const slider_r = document.getElementById('slider_r');
+        const sliderD = document.getElementById('sliderD');
+
+        // Sliders values indicator
+        const valR = document.getElementById('valR');
+        const val_r = document.getElementById('val_r');
+        const valD = document.getElementById('valD');
+
+        // Animation buttons
+        const btnAnimate = document.getElementById('btnAnimate');
+        const btnReset = document.getElementById('btnReset');
+        const statusDot = document.getElementById('statusDot');
+        const statusText = document.getElementById('statusText');
+
+        let animationFrameId = null;
+        let isAnimating = false;
+        let t = 0; // parameter trace variable
+        const step = 0.05; // speed of drawing trace
+
+        // Setup correct canvas high DPI size
+        function resizeCanvas() {
+            const rect = canvas.parentNode.getBoundingClientRect();
+            canvas.width = rect.width * window.devicePixelRatio;
+            canvas.height = rect.width * window.devicePixelRatio;
+            ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
+            drawSpirograph(false);
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+
+        // Calculate Spirograph parametric coordinates
+        function getSpiroXY(R, r, d, angle) {
+            const x = (R - r) * Math.cos(angle) + d * Math.cos(((R - r) * angle) / r);
+            const y = (R - r) * Math.sin(angle) - d * Math.sin(((R - r) * angle) / r);
+            return { x, y };
+        }
+
+        // Draw the static or ongoing shape
+        function drawSpirograph(animateCall = false) {
+            const width = canvas.width / window.devicePixelRatio;
+            const height = canvas.height / window.devicePixelRatio;
+            const centerX = width / 2;
+            const centerY = height / 2;
+
+            const R = parseFloat(sliderR.value);
+            const r = parseFloat(slider_r.value);
+            const d = parseFloat(sliderD.value);
+
+            valR.innerText = R;
+            val_r.innerText = r;
+            valD.innerText = d;
+
+            if (!animateCall) {
+                // Drawing entire completed shape statically
+                ctx.clearRect(0, 0, width, height);
+                ctx.beginPath();
+                ctx.strokeStyle = '#0D9488'; // Teal gradient indicator
+                ctx.lineWidth = 1.5;
+
+                // Loop trace to complete the design
+                const maxAngle = Math.PI * 2 * (r / gcd(R, r)); 
+                for (let angle = 0; angle <= maxAngle; angle += 0.02) {
+                    const pos = getSpiroXY(R, r, d, angle);
+                    if (angle === 0) {
+                        ctx.moveTo(centerX + pos.x, centerY + pos.y);
+                    } else {
+                        ctx.lineTo(centerX + pos.x, centerY + pos.y);
+                    }
+                }
+                ctx.stroke();
+            }
+        }
+
+        // Help calculate complete cycle of loops using greatest common divisor
+        function gcd(a, b) {
+            a = Math.abs(a);
+            b = Math.abs(b);
+            while (b) {
+                let temp = b;
+                b = a % b;
+                a = temp;
+            }
+            return a;
+        }
+
+        // Animation update sequence
+        function animateTrace() {
+            if (!isAnimating) return;
+
+            const width = canvas.width / window.devicePixelRatio;
+            const height = canvas.height / window.devicePixelRatio;
+            const centerX = width / 2;
+            const centerY = height / 2;
+
+            const R = parseFloat(sliderR.value);
+            const r = parseFloat(slider_r.value);
+            const d = parseFloat(sliderD.value);
+            
+            const maxAngle = Math.PI * 2 * (r / gcd(R, r));
+
+            if (t <= maxAngle) {
+                // Clear background lightly to create fading trailing line effect
+                ctx.fillStyle = 'rgba(2, 6, 23, 0.05)';
+                ctx.fillRect(0, 0, width, height);
+
+                ctx.beginPath();
+                ctx.strokeStyle = '#F59E0B'; // Amber accent color tracing line
+                ctx.lineWidth = 2;
+
+                // Draw miniature steps in current frame to simulate speed
+                for(let i=0; i<8; i++){
+                    const startPos = getSpiroXY(R, r, d, t);
+                    t += step;
+                    const endPos = getSpiroXY(R, r, d, t);
+                    ctx.moveTo(centerX + startPos.x, centerY + startPos.y);
+                    ctx.lineTo(centerX + endPos.x, centerY + endPos.y);
+                }
+                ctx.stroke();
+
+                animationFrameId = requestAnimationFrame(animateTrace);
+            } else {
+                stopAnimation();
+            }
+        }
+
+        function startAnimation() {
+            isAnimating = true;
+            t = 0;
+            // Clear canvas completely once
+            const width = canvas.width / window.devicePixelRatio;
+            const height = canvas.height / window.devicePixelRatio;
+            ctx.clearRect(0, 0, width, height);
+
+            statusDot.classList.remove('bg-brand-accent');
+            statusDot.classList.add('bg-brand-teal');
+            statusText.innerText = 'Calculating values...';
+
+            btnAnimate.innerHTML = '<i class="fa-solid fa-square-foot mr-2"></i><span>Stop Simulation</span>';
+            animateTrace();
+        }
+
+        function stopAnimation() {
+            isAnimating = false;
+            cancelAnimationFrame(animationFrameId);
+            statusDot.classList.add('bg-brand-accent');
+            statusDot.classList.remove('bg-brand-teal');
+            statusText.innerText = 'Trace Complete';
+            btnAnimate.innerHTML = '<i class="fa-solid fa-play mr-2"></i><span>Animate Drawing</span>';
+            drawSpirograph(false);
+        }
+
+        // Event Listeners for Controls
+        sliderR.addEventListener('input', () => { if(!isAnimating) drawSpirograph(); });
+        slider_r.addEventListener('input', () => { if(!isAnimating) drawSpirograph(); });
+        sliderD.addEventListener('input', () => { if(!isAnimating) drawSpirograph(); });
+
+        btnAnimate.addEventListener('click', () => {
+            if (isAnimating) {
+                stopAnimation();
+            } else {
+                startAnimation();
+            }
+        });
+
+        btnReset.addEventListener('click', () => {
+            stopAnimation();
+            sliderR.value = 100;
+            slider_r.value = 60;
+            sliderD.value = 45;
+            drawSpirograph(false);
+        });
+
+        // Initialize view upon load
+        window.onload = function() {
+            resizeCanvas();
+        };
+    </script>
+</body>
+</html>
